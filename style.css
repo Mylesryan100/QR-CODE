@@ -4,6 +4,7 @@
   box-sizing: border-box;
 }
 
+
 body {
   font-family: 'Outfit', sans-serif;
   background-color: hsl(212, 45%, 89%);
@@ -13,12 +14,14 @@ body {
   min-height: 100vh;
 }
 
+
 .container {
   display: flex;
   justify-content: center;
   align-items: center;
   width: 100%;
 }
+
 
 .card {
   background-color: white;
@@ -29,11 +32,13 @@ body {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
+
 .qr-image {
   width: 100%;
   border-radius: 10px;
   margin-bottom: 20px;
 }
+
 
 h1 {
   font-size: 1.25rem;
@@ -41,6 +46,7 @@ h1 {
   color: hsl(218, 44%, 22%);
   margin-bottom: 15px;
 }
+
 
 p {
   font-size: 0.9375rem;

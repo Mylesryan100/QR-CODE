@@ -4,16 +4,43 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>QR Code Component</title>
-  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <div class="container">
-    <div class="card">
-      <img src="images/image-qr-code.png" alt="QR code" class="qr-image">
+<body class="min-h-screen bg-gray-100 flex justify-center items-center font-sans">
 
-      <h1>Improve your front-end skills by building projects</h1>
-      <p>Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
-    </div>
-  </div>
+
+  <section class="max-w-sm w-full px-5">
+    <article class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col items-center text-center p-7 transition duration-300 hover:scale-105 hover:shadow-2xl">
+        <img src="images/image-qr-code.png"
+             alt="Scan this QR code to visit Frontend Mentor"
+              class="rounded-lg w-full">
+ 
+      <header>
+        <h2 class="text-xl sm:text-2xl font-bold text-gray-900 mb-3">
+          Practice front-end skills with real projects
+        </h2>
+      </header>
+
+
+      <p class="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
+        Scan the QR code to explore Frontend Mentor and start building your coding portfolio.
+      </p>
+
+
+      <a href="https://www.frontendmentor.io" target="_blank"
+         class="px-6 py-2 rounded-md bg-blue-600 text-white font-medium shadow
+                hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-400 transition">
+        Visit Frontend Mentor
+      </a>
+    </article>
+
+
+    <p class="text-center text-xs text-gray-500 mt-3">
+      Made by
+      <a href="#" class="text-blue-600 hover:underline">Myles Feliciano</a>
+    </p>
+  </section>
 </body>
 </html>
+
+
